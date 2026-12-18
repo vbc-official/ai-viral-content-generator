@@ -1,7 +1,7 @@
 ---
 name: ai-viral-content-generator
 description: >-
-  Use when applying AI Viral Content Generator: Ideate high-shareability posts, carousels, and threads built on viral psychology. Sáng tạo ý tưởng bài đăng, carousel và chuỗi bài viết dễ lan truyền.
+  Use when you need to ideate high-shareability posts, carousels, and threads built on viral psychology | Kích hoạt khi cần sáng tạo ý tưởng bài đăng, carousel và chuỗi bài viết dễ lan truyền.
 ---
 
 # AI Viral Content Generator
