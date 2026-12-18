@@ -1,12 +1,7 @@
 ---
 name: ai-viral-content-generator
-description: Ideate high-shareability posts, carousels, and threads built on viral psychology. Sáng tạo ý tưởng bài đăng, carousel và chuỗi bài viết dễ lan truyền.
-metadata:
-  title: "AI Viral Content Generator"
-  group: "Global Bilingual"
-  target_users: "Creators, Social Managers / Nhà sáng tạo, Quản trị Fanpage"
-  menu_categories: ["Trending", "Marketing", "Writing"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Viral Content Generator: Ideate high-shareability posts, carousels, and threads built on viral psychology. Sáng tạo ý tưởng bài đăng, carousel và chuỗi bài viết dễ lan truyền.
 ---
 
 # AI Viral Content Generator
